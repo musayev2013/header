@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+  width: 100%;
+  height: 90px;
+  background-color: #1f3b4e;
+  display: flex;
+    justify-content: end; 
+}
+.headdiv{
+   display: flex;
+    align-items: center;
+    margin-right: 70%;
+    
+}
+.img1{
+ height: 50px;
+ width: 200px;
+
+}
+.headerbtn{
+ width: 100px;
+ height: 50px;
+ margin-right: 50px;
+ margin-top: 20px;
+ background-color: #0f406300;
+ border: none;
+ color: rgb(0, 84, 3);
+ font-size: 15px;
+}
+.headerbtn:hover{
+  color: white;
+  transition: 2.5s;
+}
+.divh1{
+
+}
